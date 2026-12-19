@@ -14,7 +14,7 @@ workflows:
       groups:
         # Holds CERTIFICATE_PRIVATE_KEY (secret): the RSA key the
         # Apple Distribution certificate is created from and reused with.
-        - ios_signing
+        - ios-group
       vars:
         BUNDLE_ID: com.felixyaw.chaleact
     triggering:
