@@ -70,5 +70,9 @@
 		<true/>
 		<key>UIViewControllerBasedStatusBarAppearance</key>
 		<false/>
+		<key>ITSAppUsesNonExemptEncryption</key>
+		<false/>
+		<key>NSMotionUsageDescription</key>
+		<string>Chale Act uses motion sensors so you can tilt your phone to score or pass a word.</string>
 	</dict>
 </plist>
